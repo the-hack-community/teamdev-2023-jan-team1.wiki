@@ -1,1 +1,0 @@
-[画面仕様書](https://github.com/the-hack-community/teamdev-2023-jan-team1/wiki/%E7%94%BB%E9%9D%A2%E4%BB%95%E6%A7%98%E6%9B%B8)
